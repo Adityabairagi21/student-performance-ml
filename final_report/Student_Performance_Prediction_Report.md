@@ -4,11 +4,11 @@
 
 | | |
 |---|---|
-| Submitted by | [Student Name] |
-| Roll Number | [Roll Number] |
+| Submitted by | Aaditya Bairagi |
+| Roll Number | 0834AL241001 |
 | Course | B.Tech Computer Science & Engineering (AI/ML) |
 | Institute | Sushila Devi Bansal College of Engineering, Indore |
-| Submission Date | [Submission Date] |
+| Submission Date | 26 October 2026 |
 | Code Repository | https://github.com/Adityabairagi21/student-performance-ml |
 
 <!-- BODY -->
@@ -17,11 +17,11 @@
 
 I hereby declare that the project report titled "Student Performance Prediction Using Machine Learning", submitted as part of the internship assignment "Machine Learning Application & Model Evaluation", is a record of my own work. All experimental results in this report were produced by running the project code on the public UCI Student Performance dataset, and every external source used is acknowledged in the References section.
 
-Name: [Student Name]
+Name: Aaditya Bairagi
 
-Roll Number: [Roll Number]
+Roll Number: 0834AL241001
 
-Signature: ____________________          Date: [Submission Date]
+Signature: ____________________          Date: 26 October 2026
 
 \pagebreak
 

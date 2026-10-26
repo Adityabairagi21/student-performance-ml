@@ -2,6 +2,8 @@
 
 *Machine Learning Application & Model Evaluation, college ML internship assignment*
 
+**Author:** Aaditya Bairagi (Roll No. 0834AL241001), B.Tech CSE (AI/ML), Sushila Devi Bansal College of Engineering, Indore
+
 This project predicts a secondary-school student's **final grade (0–20)** from earlier grades,
 study time, absences, past failures and a few background factors. It trains and compares four
 regression models with 5-fold cross-validation and a held-out test set, checks for overfitting,
